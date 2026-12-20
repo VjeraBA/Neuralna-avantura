@@ -1,0 +1,6 @@
+{
+  "name": "Neuralna avantura: Otkrij kako AI uči!",
+  "description": "Interaktivna edukativna 3D web igra na hrvatskom jeziku za učenike 7. i 8. razreda o tome kako rade i uče umjetne neuronske mreže.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
